@@ -57,9 +57,9 @@ Add your deployed portfolio URL here.
 
 ## 📬 Contact
 
-* LinkedIn: Add your LinkedIn URL
+* LinkedIn: linkedin.com/in/suraj-bhan-yadav0026
 * GitHub: https://github.com/suraj-bhanyadav0026
-* Email: Add your email
+* Email: Add your email: surajbhanyadav0026@gmail.com
 
 ---
 
